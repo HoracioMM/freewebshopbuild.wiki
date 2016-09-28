@@ -1,0 +1,2 @@
+Welcome to the freewebshopbuild wiki!
+We hebben het allemaal wel eens voor. We zoeken een leuk cadeau voor een vriend, familie of je lief maar zitten inspiratieloos alle shops af te schuimen. Het webontwikkeling bedrijf Libaro uit Brugge lanceert MyTop5, een gratis website vol inspiratie om het perfecte geschenk te vinden.
